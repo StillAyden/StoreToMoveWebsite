@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /UnderConstruction.html
+
+Sitemap: https://www.storetomove.co.za/sitemap.xml
