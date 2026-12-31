@@ -873,27 +873,10 @@ ul {
   overflow: hidden;
 }
 
-.feature-card::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--clr-orange), var(--clr-orange-lt));
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: var(--transition);
-}
-
 .feature-card:hover {
   border-color: rgba(255, 98, 0, 0.3);
   transform: translateY(-6px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, calc(0.5 * var(--shadow-a)));
-}
-
-.feature-card:hover::after {
-  transform: scaleX(1);
 }
 
 .feature-icon {
